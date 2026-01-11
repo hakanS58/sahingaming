@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Şahin Gaming / Tarih</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<style>
+       body{
+        padding: 0px;
+        margin: 0px;
+        overflow-x: hidden;
+    }
+    header{
+        width: 100%;
+        background-color: black;
+    }
+    header img{
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    nav{
+        width: 100%;
+        min-height: 40px;
+        background-color: black;
+        text-align: center;
+        padding: 10px 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+    nav a{
+        text-decoration: none;
+        color: rgb(82, 82, 255);
+        font-size: 20px;
+        font-family: "Kanit", sans-serif;
+        display: inline-block;
+        padding: 5px 10px;
+        white-space: nowrap;
+    }
+    nav a:hover{
+        color: white;
+        
+    }
+    .aleft{
+        margin-left: 0;
+    }
+
+    section{
+        width: 100%;
+        min-height: auto;
+        background-color: #0f172a;
+        padding: 20px 0;
+    }
+    .baliklabel{
+        font-family: monospace;
+        font-size: 40px;
+        color: white;
+        display: block;
+        width: fit-content;
+        margin: 10px auto;
+        text-align: center;
+        padding: 0 5px;
+    }
+    .icerikdiv{
+        max-width: 1300px;
+        width: 100%;
+        min-height: 1000px;
+        margin: 0 auto;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+    .iceriklabel{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: white;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+        footer{
+        width: 100%;
+        min-height: 50px;
+        background-color: black;
+        text-align: center;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color: white;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+    }
+    .basadön{
+        text-decoration: none;
+        color: white;
+        font-family: monospace;
+        font-size: 40px;
+        background-color: rgb(82, 82, 255); 
+        border-radius: 10px;
+        padding: 10px 20px;
+        display: inline-block;
+        text-align: center;
+    }
+    .basadön:hover{
+      background-color: black;
+    }
+    .resimdiv{
+        background-color: white;
+        width: 250px;
+        height: 250px;
+        border-radius: 10px;
+        margin-right: 15px;
+        margin-bottom: 15px;
+        float: left;
+        overflow: hidden;
+        flex-shrink: 0;
+    }
+    .resimdiv img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+        display: block;
+    }
+    
+    .tarih-section{
+        clear: both;
+        margin-bottom: 40px;
+        overflow: hidden;
+    }
+    
+    .tarih-content{
+        overflow: hidden;
+    }
+
+
+    @media screen and (max-width: 768px) {
+        nav{
+            
+            gap: 5px;
+        }
+        nav a{
+            font-size: 16px;
+            padding: 5px;
+        }
+        
+        .baliklabel{
+            font-size: 24px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        
+        .icerikdiv{
+            padding: 0 15px;
+        }
+        
+        .iceriklabel{
+            font-size: 16px;
+            padding: 0 5px;
+        }
+        
+        .basadön{
+            font-size: 24px;
+            padding: 8px 16px;
+        }
+        
+        .resimdiv{
+            width: 100%;
+            max-width: 300px;
+            height: 200px;
+            float: none;
+            margin: 0 auto 20px;
+            display: block;
+        }
+        
+        .tarih-section{
+            text-align: center;
+        }
+        
+        .tarih-content{
+            text-align: left;
+        }
+        
+        h2, label[style*="font-family: monospace"]{
+            font-size: 20px !important;
+            padding: 8px 12px !important;
+            display: inline-block;
+            margin: 15px auto;
+        }
+        
+        footer{
+            font-size: 14px;
+            padding: 15px 10px;
+        }
+        
+        div[style*="margin-left: 10px"]{
+            text-align: left;
+            display: block;
+            margin: 10px 0;
+        }
+    }
+    
+    @media screen and (max-width: 480px) {
+        nav a{
+            font-size: 14px;
+        }
+        
+        .baliklabel{
+            font-size: 20px;
+        }
+        
+        .iceriklabel{
+            font-size: 14px;
+        }
+        
+        .basadön{
+            font-size: 20px;
+            padding: 6px 12px;
+        }
+        
+        .resimdiv{
+            height: 180px;
+        }
+        
+        h2, label[style*="font-family: monospace"]{
+            font-size: 18px !important;
+            padding: 6px 10px !important;
+        }
+        
+        footer{
+            font-size: 12px;
+        }
+    }
+    
+    @media screen and (min-width: 769px) and (max-width: 1024px) {
+        .baliklabel{
+            font-size: 32px;
+        }
+        
+        .resimdiv{
+            width: 200px;
+            height: 200px;
+        }
+    }
+
+</style>
+<body>
+
+       <header>
+        <img src="sahingamingbanner.png" alt="Şahin Gaming Banner">
+    </header>
+    <nav>
+        <a href="index.html"><b>ANA SAYFA</b></a>
+        <a style="color:white;" class="aleft" href="tarih.html"><b>TARİH</b></a>
+        <a class="aleft" href="turler.html"><b>TÜRLER</b></a>
+        <a class="aleft" href="espor.html"><b>E-SPOR</b></a>
+        <a class="aleft" href="satis.html"><b>OYUN AL</b></a>
+        <a class="aleft" href="hakkimizda.html"><b>HAKKIMIZDA</b></a>
+        <a class="aleft" href="odevler.html"><b>ÖDEVLER</b></a>
+    </nav>
+
+    <section>
+        
+        <div class="icerikdiv">
+          
+          <center><label class="baliklabel"><b>🎮 Oyun Sektörünün <span style="background-color: rgb(82, 82, 255); border-radius: 10px;">Tarihi</span></b></label></center><br>
+          <br></center>
+            <label class="iceriklabel">
+                Oyun sektörü, teknolojinin gelişimine paralel olarak sürekli değişmiş ve her dönemde farklı platformlarla büyümüştür. Basit grafiklerle başlayan bu yolculuk, günümüzde gerçekçi grafikler, çevrim içi rekabet ve küresel bir ekonomi hâline gelmiştir.
+            </label> <br> <br><br>
+
+            <div class="tarih-section">
+            <label style="font-family: monospace; color: rgb(82, 82, 255); background-color: white; font-size: 25px; border-radius: 10px; padding: 5px 15px;"><b> 🕹️ 1. Atari Dönemi (1970–1985)</b></label><br><br>
+            <div class="resimdiv">
+                <img src="atariresim1.png" alt="Atari Dönemi">
+            </div>
+            <div class="tarih-content">
+             <label class="iceriklabel">
+                Oyun sektörünün temelleri 1970’li yıllarda atılmıştır.
+1972’de Atari firması tarafından geliştirilen Pong, ilk büyük ticari video oyunlarından biri olmuştur. <br><br>
+
+Bu dönemin özellikleri: <br> <br>
+                 <div style="margin-left: 10px; display: inline-block;">
+                <li>Basit grafikler ve sesler</li>
+                <li>Jetonlu arcade (atari salonu) makineleri</li>
+                <li>Evlerde televizyona bağlanan ilk oyun cihazları</li>
+                <li>Tek oyunlu veya sınırlı oyun seçenekleri</li></div>
+                <br> <br>
+            Atari dönemi, oyunların eğlence sektöründe yer edinmesini sağlamış ve oyun kültürünü başlatmıştır.
+            </label>
+            </div>
+            </div>
+
+            <div class="tarih-section">
+                       <label style="font-family: monospace; color: rgb(82, 82, 255); background-color: white; font-size: 25px; border-radius: 10px; padding: 5px 15px;"><b> 🎮 2. Konsolların Yükselişi (1985–2000)</b></label><br><br>
+            <div class="resimdiv">
+                <img src="konsolresim1.png" alt="Konsolların Yükselişi">
+            </div>
+            <div class="tarih-content">
+             <label class="iceriklabel">
+1980’lerin ortasından itibaren ev konsolları yaygınlaşmıştır.
+Özellikle Nintendo ve daha sonra SEGA, sektöre yön vermiştir. <br><br>
+
+Önemli gelişmeler: <br> <br>
+                 <div style="margin-left: 10px; display: inline-block;">
+                <li>Nintendo Entertainment System (NES)</li>
+                <li>Super Mario, Zelda, Sonic gibi ikonik oyunlar</li>
+                <li>Oyun kartuşları ve CD’lerin kullanılması</li>
+                <li>Hikâye anlatımı ve karakter odaklı oyunların artması</li></div>
+                <br> <br> <br> <br>
+                1990’larda Sony PlayStation’ın çıkışıyla birlikte: <br> <br>
+                 <div style="margin-left: 10px; display: inline-block;">
+                <li>3D grafikler yaygınlaştı</li>
+                <li>Oyunlar çocuk eğlencesi olmaktan çıkıp her yaşa hitap eden bir medya hâline geldi</li>
+              </div> 
+            </label>
+            </div>
+            </div>
+
+            <div class="tarih-section">
+        <label style="font-family: monospace; color: rgb(82, 82, 255); background-color: white; font-size: 25px; border-radius: 10px; padding: 5px 15px;"><b> 🖥️ 3. PC Oyunlarının Yükselişi (1990–2010)</b></label><br><br>
+            <div class="resimdiv">
+                <img src="pcresim1.png" alt="PC Oyunları">
+            </div>
+            <div class="tarih-content">
+             <label class="iceriklabel">
+Bilgisayarların yaygınlaşmasıyla birlikte PC oyunları büyük önem kazandı. <br><br>
+
+Bu dönemde: <br> <br>
+                 <div style="margin-left: 10px; display: inline-block;">
+                <li>Strateji (Age of Empires)</li>
+                <li>FPS (Doom, Counter-Strike)</li>
+                <li>Simülasyon ve rol yapma oyunları (The Sims, World of Warcraft)</li>
+                Gibi oyun türleri öne çıktı.</div>
+                <br> <br> <br> <br>
+                PC oyunlarının sektöre katkıları: <br> <br>
+                 <div style="margin-left: 10px; display: inline-block;">
+                <li>Mod (oyun içi düzenleme) kültürü</li>
+                <li>Klavye–mouse ile daha hassas kontrol</li>
+                <li>İnternet üzerinden çok oyunculu oyunların temeli</li>
+              </div> 
+            </label>
+            </div>
+            </div>
+
+            <div class="tarih-section">
+        <label style="font-family: monospace; color: rgb(82, 82, 255); background-color: white; font-size: 25px; border-radius: 10px; padding: 5px 15px;"><b>🌐 4. Online Oyunlar Dönemi (2000–2015)</b></label><br><br>
+            <div class="resimdiv">
+                <img src="onlineresim1.jpg" alt="Online Oyunlar">
+            </div>
+            <div class="tarih-content">
+             <label class="iceriklabel">
+    İnternetin yaygınlaşmasıyla oyunlar çevrim içi hâle geldi. <br><br>
+
+Bu dönemin özellikleri: <br> <br>
+                 <div style="margin-left: 10px; display: inline-block;">
+                <li>MMORPG oyunlar (World of Warcraft, Metin2)</li>
+                <li>Online FPS ve MOBA türleri (CS, LoL, Dota)</li>
+                <li>Oyuncuların dünyanın her yerinden birlikte oynaması</li>
+                <li>E-sporun doğuşu ve profesyonelleşmesi</li></div>
+                <br> <br>
+            Oyunlar artık sadece eğlence değil, rekabet, sosyal etkileşim ve kariyer alanı hâline gelmiştir. 
+            </label>
+            </div>
+            </div>
+
+            <div class="tarih-section">
+                    <label style="font-family: monospace; color: rgb(82, 82, 255); background-color: white; font-size: 25px; border-radius: 10px; padding: 5px 15px;"><b> 📱 5. Mobil Oyunlar Dönemi (2010–Günümüz)</b></label><br><br>
+            <div class="resimdiv">
+                <img src="mobilresim1.png" alt="Mobil Oyunlar">
+            </div>
+            <div class="tarih-content">
+             <label class="iceriklabel">
+Akıllı telefonların yaygınlaşmasıyla birlikte mobil oyunlar, oyun sektörünün en büyük parçası hâline gelmiştir.<br><br>
+
+Öne çıkan özellikler:<br> <br>
+                 <div style="margin-left: 10px; display: inline-block;">
+                <li>Herkesin her yerde oyun oynayabilmesi</li>
+                <li>Basit ama bağımlılık yapıcı tasarımlar</li>
+                <li>Candy Crush, Clash of Clans, PUBG Mobile gibi oyunlar</li>
+                <li>Ücretsiz indirilen ancak oyun içi satın alma sistemi</li>
+                </div> <br> <br> <br> <br>
+                Mobil oyunlar sayesinde:<br> <br>
+                 <div style="margin-left: 10px; display: inline-block;">
+                <li>Oyun sektörü küresel ölçekte büyüdü</li>
+                <li>Küçük geliştiriciler bile büyük kitlelere ulaşabildi</li>
+              </div> 
+            </label>
+            </div>
+            </div>
+
+            <div class="tarih-section">
+                      <label style="font-family: monospace; color: rgb(82, 82, 255); background-color: white; font-size: 25px; border-radius: 10px; padding: 5px 15px;"><b>🚀 Günümüz ve Gelecek (2026–…)</b></label><br><br>
+            <div class="resimdiv">
+                <img src="gelecekresim1.avif" alt="Günümüz ve Gelecek">
+            </div>
+            <div class="tarih-content">
+             <label class="iceriklabel">
+Günümüzde oyun sektörü: <br> <br>
+                 <div style="margin-left: 10px; display: inline-block;">
+                <li>VR (Sanal Gerçeklik) ve AR</li>
+                <li>Bulut oyun sistemleri</li>
+                <li>Yapay zekâ destekli oyunlar</li>
+                <li>E-spor ve yayıncılık (Twitch, YouTube)</li></div>
+                <br> <br>
+            gibi alanlarla gelişmeye devam etmektedir.
+            </label>
+            </div>
+            </div>
+
+            <div class="tarih-section">
+                          <label style="font-family: monospace; color: rgb(82, 82, 255); background-color: white; font-size: 25px; border-radius: 10px; padding: 5px 15px;"><b>🎯 SONUÇ</b></label><br><br>
+            <div class="tarih-content">
+             <label class="iceriklabel">
+Oyun sektörü;<br> <br>
+                 <div style="margin-left: 10px; display: inline-block;">
+                <li>1970’lerde basit atari makineleriyle başlamış</li>
+                <li>Konsollar ve PC’lerle büyümüş</li>
+                <li>Online ve mobil oyunlarla küresel bir endüstri hâline gelmiştir</li>
+                </div> <br><br>
+            Bugün oyunlar, sadece eğlence değil; teknoloji, ekonomi, sosyal hayat ve kültürün önemli bir parçasıdır.
+            </label>
+            </div>
+            </div>
+
+              <center><label class="baliklabel"><b>Buraya Kadar Okuduğun İçin Teşekkürler</b></label> <br> <br>
+            <a class="basadön" href="tarih.html"><b>Başa Dön</b></a>
+        
+        </center>
+       
+        </div>
+
+      
+        
+       
+    </section>
+
+  <footer><span style="margin-top: 5px; display: inline-block;">© 2025 | Şahin Gaming</span></footer>
+  
+    
+</body>
+</html>

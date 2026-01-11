@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Şahin Gaming / Açık Dünya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<style>
+      body{
+        padding: 0px;
+        margin: 0px;
+        overflow-x: hidden;
+    }
+    header{
+        width: 100%;
+        background-color: black;
+    }
+    header img{
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    nav{
+        width: 100%;
+        min-height: 50px;
+        background-color: black;
+        text-align: center;
+        padding: 10px 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+    nav a{
+        text-decoration: none;
+        color: rgb(82, 82, 255);
+        font-size: 20px;
+        font-family: "Kanit", sans-serif;
+        display: inline-block;
+        padding: 5px 10px;
+        white-space: nowrap;
+    }
+    nav a:hover{
+        color: white;
+        
+    }
+    .aleft{
+        margin-left: 0;
+    }
+
+    section{
+        width: 100%;
+        min-height: auto;
+        background-color: #0f172a;
+        padding: 20px 0;
+    }
+    .baliklabel{
+        font-family: monospace;
+        font-size: 40px;
+        color: white;
+        display: block;
+        width: fit-content;
+        margin: 10px auto;
+        text-align: center;
+        padding: 0 5px;
+    }
+    .icerikdiv{
+        max-width: 1100px;
+        width: 100%;
+        min-height: 1000px;
+        margin: 0 auto;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+    .iceriklabel{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: white;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+    .kutu{
+        width: 100%;
+        min-height: 200px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgb(107, 107, 107);
+        border: 3px;
+        border-style: solid;
+        border-color: rgb(82, 82, 255);
+        padding: 15px;
+        box-sizing: border-box;
+        margin-bottom: 20px;
+    }
+    footer{
+        width: 100%;
+        min-height: 50px;
+        background-color: black;
+        text-align: center;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color: white;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+    }
+    .basadön{
+        text-decoration: none;
+        color: white;
+        font-family: monospace;
+        font-size: 40px;
+        background-color: rgb(82, 82, 255); 
+        border-radius: 10px;
+        padding: 10px 20px;
+        display: inline-block;
+        text-align: center;
+    }
+    .basadön:hover{
+      background-color: black;
+    }
+    .oyunlardiv{
+        width: 100%;
+        min-height: 300px;
+        background-color: #1d2842;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        border-radius: 10px;
+        padding: 20px;
+        box-sizing: border-box;
+        clear: both;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .oyunresimdiv{
+        width: 250px;
+        height: 250px;
+        background-color: white;
+        border-radius: 10px;
+        flex-shrink: 0;
+        overflow: hidden;
+    }
+    .oyunresimdiv img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+    .oyunbilgidiv{
+        flex: 1;
+        min-width: 250px;
+    }
+    .oyunlardiv a{
+        text-decoration: none;
+        color: white;
+        padding: 5px 10px;
+        display: inline-block;
+        margin: 5px 5px 5px 0;
+    }
+    .oyunlardiv a:hover{
+        background-color: black;
+        border-radius: 5px;
+    }
+    .indirme-linkleri{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    
+    @media screen and (max-width: 768px) {
+        nav{
+            
+            gap: 5px;
+        }
+        nav a{
+            font-size: 16px;
+            padding: 5px;
+        }
+        
+        .baliklabel{
+            font-size: 24px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        
+        .icerikdiv{
+            padding: 0 15px;
+        }
+        
+        .iceriklabel{
+            font-size: 16px;
+            padding: 0 5px;
+        }
+        
+        .basadön{
+            font-size: 24px;
+            padding: 8px 16px;
+        }
+        
+        .oyunlardiv{
+            flex-direction: column;
+            padding: 15px;
+        }
+        
+        .oyunresimdiv{
+            width: 100%;
+            max-width: 300px;
+            height: 200px;
+            margin: 0 auto;
+        }
+        
+        .oyunbilgidiv{
+            width: 100%;
+            text-align: center;
+        }
+        
+        .indirme-linkleri{
+            justify-content: center;
+        }
+        
+        .oyunlardiv label{
+            display: block;
+            margin: 10px 0 !important;
+            text-align: center;
+        }
+        
+        footer{
+            font-size: 14px;
+            padding: 15px 10px;
+        }
+    }
+    
+    @media screen and (max-width: 480px) {
+        nav a{
+            font-size: 14px;
+        }
+        
+        .baliklabel{
+            font-size: 20px;
+        }
+        
+        .iceriklabel{
+            font-size: 14px;
+        }
+        
+        .basadön{
+            font-size: 20px;
+            padding: 6px 12px;
+        }
+        
+        .oyunresimdiv{
+            height: 180px;
+        }
+        
+        .oyunlardiv{
+            padding: 10px;
+        }
+        
+        .oyunlardiv label{
+            font-size: 18px !important;
+        }
+        
+        .indirme-linkleri label{
+            font-size: 18px !important;
+            padding: 8px 12px !important;
+        }
+        
+        footer{
+            font-size: 12px;
+        }
+    }
+    
+    @media screen and (min-width: 769px) and (max-width: 1024px) {
+        .baliklabel{
+            font-size: 32px;
+        }
+        
+        .oyunlardiv{
+            align-items: flex-start;
+        }
+    }
+
+
+    
+
+
+</style>
+<body>
+
+    <header>
+        <img style="padding: 0px;" width="100%" src="sahingamingbanner.png" alt="">
+    </header>
+    <nav>
+        <a href="index.html"><b>ANA SAYFA</b></a>
+        <a class="aleft" href="tarih.html"><b>TARİH</b></a>
+        <a style="color: white;" class="aleft" href="turler.html"><b>TÜRLER</b></a>
+        <a class="aleft" href="espor.html"><b>E-SPOR</b></a>
+        <a class="aleft" href="satis.html"><b>OYUN AL</b></a>
+        <a class="aleft" href="hakkimizda.html"><b>HAKKIMIZDA</b></a>
+        <a class="aleft" href="odevler.html"><b>ÖDEVLER</b></a>
+    </nav>
+
+    <section>
+        
+        <div class="icerikdiv">
+             <center><label class="baliklabel"><b>Açık Dünya <span style="background-color: rgb(82, 82, 255); border-radius: 10px;">OYUNLARI</span></b></label></center><br>
+            <label class="iceriklabel">
+      Oyuncuya geniş ve özgür bir oyun alanı sunan oyunlardır.
+            </label> <br> <br> <br>
+            <label style="font-size: 25px; background-color: rgb(255, 255, 255); border-radius: 10px; color: rgb(82, 82, 255);" class="iceriklabel">
+     <b> Bu Türün Popüler Oyunları</b>
+            </label> 
+
+            <div class="oyunlardiv">
+                <div class="oyunresimdiv">
+                    <img src="ad1.jpg" alt="">
+                </div>
+                <div class="oyunbilgidiv">
+            <label style="font-size: 25px; margin-top: 13px; display: inline-block" class="iceriklabel">
+               <b>Grand Theft Auto V (GTA V)</b>
+            </label> <br>
+
+            <label style=" margin-top: 13px; display: inline-block" class="iceriklabel">
+               <b>Konusu: </b>Los Santos adlı büyük bir şehirde geçen oyunda, üç farklı karakterin suç, <br> para ve güç etrafında şekillenen hikâyesi anlatılır. <br> Oyuncu; soygunlar yapar, görevler tamamlar ve şehirde özgürce dolaşır.
+            </label> <br>
+
+            <label style=" margin-top: 13px; display: inline-block" class="iceriklabel">
+               <b>İndirme Seçenekleri</b>
+            </label> <br>
+
+            <div class="indirme-linkleri">
+            <label style="display: inline-block; background-color: rgb(82, 82, 255); color: white; font-size: 25px; border-radius: 5px; padding: 5px 15px;" class="iceriklabel">
+               <b><a href="https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/" target="_blank">Steam</a></b>
+            </label>
+              <label style="display: inline-block; background-color: rgb(82, 82, 255); color: white; font-size: 25px; border-radius: 5px; padding: 5px 15px;" class="iceriklabel">
+               <b><a href="https://store.epicgames.com/tr/p/grand-theft-auto-v" target="_blank"> Epic Games</a></b>
+            </label>
+            <label style="display: inline-block; background-color: rgb(82, 82, 255); color: white; font-size: 25px; border-radius: 5px; padding: 5px 15px;" class="iceriklabel">
+               <b><a href="https://www.rockstargames.com/gta-v" target="_blank">Oyunun Sitesi</a></b>
+            </label>   </div> </div>
+   </div>
+
+   <div class="oyunlardiv">
+                <div class="oyunresimdiv">
+                    <img src="ad2.jpg" alt="">
+                </div>
+                <div class="oyunbilgidiv">
+            <label style="font-size: 25px; margin-top: 13px; display: inline-block" class="iceriklabel">
+               <b>Red Dead Redemption 2</b>
+            </label> <br>
+
+            <label style=" margin-top: 13px; display: inline-block" class="iceriklabel">
+               <b>Konusu: </b>Vahşi Batı döneminde geçen oyunda, Arthur Morgan adlı bir kanun kaçağının <br> hikâyesi işlenir. Oyuncu; hayatta kalma, çete sadakati ve ahlaki <br> seçimlerle dolu bir dünyada yol alır.
+            </label> <br>
+
+            <label style=" margin-top: 13px; display: inline-block" class="iceriklabel">
+               <b>İndirme Seçenekleri</b>
+            </label> <br>
+
+            <div class="indirme-linkleri">
+            <label style="display: inline-block; background-color: rgb(82, 82, 255); color: white; font-size: 25px; border-radius: 5px; padding: 5px 15px;" class="iceriklabel">
+               <b><a href="https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/" target="_blank">Steam</a></b>
+            </label>
+              <label style="display: inline-block; background-color: rgb(82, 82, 255); color: white; font-size: 25px; border-radius: 5px; padding: 5px 15px;" class="iceriklabel">
+               <b><a href="https://store.epicgames.com/tr/p/red-dead-redemption-2" target="_blank">Epic Games</a></b>
+            </label>
+            <label style="display: inline-block; background-color: rgb(82, 82, 255); color: white; font-size: 25px; border-radius: 5px; padding: 5px 15px;" class="iceriklabel">
+               <b><a href="https://www.rockstargames.com/reddeadredemption2" target="_blank">Oyunun Sitesi</a></b>
+            </label> </div>  </div> 
+   </div>
+
+
+   <div class="oyunlardiv">
+                <div class="oyunresimdiv">
+                    <img src="ad3.avif" alt="">
+                </div>
+                <div class="oyunbilgidiv">
+            <label style="font-size: 25px; margin-top: 13px; display: inline-block" class="iceriklabel">
+               <b>The Legend of Zelda: Breath of the Wild</b>
+            </label> <br>
+
+            <label style=" margin-top: 13px; display: inline-block" class="iceriklabel">
+               <b>Konusu: </b>Hyrule adlı fantastik bir dünyada geçen oyunda, kahraman <br> Link olarak dünyayı kurtarmaya çalışırsın. Keşif, bulmacalar ve <br> özgür oynanış ön plandadır.
+            </label> <br>
+
+            <label style=" margin-top: 13px; display: inline-block" class="iceriklabel">
+               <b>İndirme Seçenekleri</b>
+            </label> <br>
+<div class="indirme-linkleri">
+            
+            <label style="display: inline-block; background-color: rgb(82, 82, 255); color: white; font-size: 25px; border-radius: 5px; padding: 5px 15px;" class="iceriklabel">
+               <b><a href="https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/?srsltid=AfmBOorKmkxY9jK2kVR9Tgwoe_3RURzvX7Mx4f-4u7CuT9kBHTDnv3wo" target="_blank">Nintendo</a></b>
+            </label></div>   </div>
+   </div>
+
+    <div class="oyunlardiv">
+                <div class="oyunresimdiv">
+                    <img src="acikdunyatur.png" alt="">
+                </div>
+                <div class="oyunbilgidiv">
+            <label style="font-size: 25px; margin-top: 13px; display: inline-block" class="iceriklabel">
+               <b>Tüm Açık Dünya Oyunlarını Görmek İçin <br>Aşağıdaki İndirme Seçeneklerine Göz Atabilirsiniz</b>
+            </label> <br>
+<div class="indirme-linkleri">
+            <label style="display: inline-block; background-color: rgb(82, 82, 255); color: white; font-size: 25px; border-radius: 5px; padding: 5px 15px;" class="iceriklabel">
+               <b><a href="https://store.steampowered.com/category/exploration_open_world/?l=turkish" target="_blank">Steam</a></b>
+            </label>
+            <label style="display: inline-block; background-color: rgb(82, 82, 255); color: white; font-size: 25px; border-radius: 5px; padding: 5px 15px;" class="iceriklabel">
+               <b><a href="https://store.epicgames.com/tr/c/open-world-games?sortBy=releaseDate&sortDir=DESC&count=40" target="_blank">Epic Games</a></b>
+            </label> 
+            <label style="display: inline-block; background-color: rgb(82, 82, 255); color: white; font-size: 25px; border-radius: 5px; padding: 5px 15px;" class="iceriklabel">
+               <b><a href="https://play.google.com/store/apps/developer?id=Open+World+Games&hl=tr" target="_blank">Google Play</a></b>
+            </label>  </div> </div> 
+   </div>
+    
+
+ <center>
+   
+            <a style="margin-top: 20px; display: inline-block;" class="basadön" href="turler.html"><b>Oyun Türlerine Geri Dön</b></a>
+        
+        </center>
+        
+        </div>
+    </section>
+
+  <footer><span style="margin-top: 5px; display: inline-block;">© 2025 | Şahin Gaming</span></footer>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Şahin Gaming / E-Spor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    body{
+        padding: 0px;
+        margin: 0px;
+        overflow-x: hidden;
+    }
+    header{
+        width: 100%;
+        background-color: black;
+    }
+    header img{
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    nav{
+        width: 100%;
+        min-height: 50px;
+        background-color: black;
+        text-align: center;
+        padding: 10px 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+    nav a{
+        text-decoration: none;
+        color: rgb(82, 82, 255);
+        font-size: 20px;
+        font-family: "Kanit", sans-serif;
+        display: inline-block;
+        padding: 5px 10px;
+        white-space: nowrap;
+    }
+    nav a:hover{
+        color: white;
+        
+    }
+    .aleft{
+        margin-left: 0;
+    }
+ 
+    section{
+        width: 100%;
+        min-height: auto;
+        background-color: #0f172a;
+        padding: 20px 0;
+    }
+    .baliklabel{
+        font-family: monospace;
+        font-size: 40px;
+        color: white;
+        display: block;
+        width: fit-content;
+        margin: 10px auto;
+        text-align: center;
+        padding: 0 5px;
+    }
+    .icerikdiv{
+        max-width: 1100px;
+        width: 100%;
+        min-height: 1000px;
+        margin: 0 auto;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+    .iceriklabel{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: white;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+    .kutu{
+        width: 100%;
+        min-height: 200px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgb(107, 107, 107);
+        border: 3px;
+        border-style: solid;
+        border-color: rgb(82, 82, 255);
+        padding: 15px;
+        box-sizing: border-box;
+        margin-bottom: 20px;
+    }
+    footer{
+        width: 100%;
+        min-height: 50px;
+        background-color: black;
+        text-align: center;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color: white;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+    }
+    .basadön{
+        text-decoration: none;
+        color: white;
+        font-family: monospace;
+        font-size: 40px;
+        background-color: rgb(82, 82, 255); 
+        border-radius: 10px;
+        padding: 10px 20px;
+        display: inline-block;
+        text-align: center;
+    }
+    .basadön:hover{
+      background-color: black;
+    }
+    .turlerdiv1{
+        width: 250px;
+        height: 250px;
+        border-radius: 10px;
+        background-color: white;
+        box-shadow: 0 10px 25px rgb(0, 0, 0);
+        transition: transform 0.3s;
+        float: left;
+        margin-bottom: 50px;
+    }
+    .turlerdiv1:hover{
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgb(255, 141, 3);
+    }
+
+    .turlerdiv2{
+        width: 250px;
+        height: 250px;
+        border-radius: 10px;
+        background-color: white;
+        box-shadow: 0 10px 25px rgb(0, 0, 0);
+        transition: transform 0.3s;
+        float: left;
+        margin-bottom: 50px;
+    }
+    .turlerdiv2:hover{
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgb(6, 101, 253);
+    }
+
+    .turlerdiv3{
+        width: 250px;
+        height: 250px;
+        border-radius: 10px;
+        background-color: white;
+        box-shadow: 0 10px 25px rgb(0, 0, 0);
+        transition: transform 0.3s;
+        float: left;
+        margin-bottom: 50px;
+    }
+    .turlerdiv3:hover{
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgb(133, 255, 89);
+    }
+
+    .turlerdiv4{
+        width: 250px;
+        height: 250px;
+        border-radius: 10px;
+        background-color: white;
+        box-shadow: 0 10px 25px rgb(0, 0, 0);
+        transition: transform 0.3s;
+        float: left;
+        margin-bottom: 50px;
+    }
+    .turlerdiv4:hover{
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgb(255, 57, 225);
+    }
+
+    .cardtasarim{
+        margin-bottom: 40px;
+    }
+    .cardresim{
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+    
+    .cards-container{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin: 20px 0;
+        clear: both;
+    }
+    
+    .card{
+        flex: 0 0 calc(33.333% - 20px);
+        max-width: 300px;
+        min-width: 250px;
+    }
+    
+    .carousel-container{
+        margin: 20px 0;
+    }
+    
+    .carousel-item img{
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+
+
+    @media screen and (max-width: 768px) {
+        nav{
+            
+            gap: 5px;
+        }
+        nav a{
+            font-size: 16px;
+            padding: 5px;
+        }
+        
+        .baliklabel{
+            font-size: 24px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        
+        .icerikdiv{
+            padding: 0 15px;
+        }
+        
+        .iceriklabel{
+            font-size: 16px;
+            padding: 0 5px;
+        }
+        
+        .basadön{
+            font-size: 24px;
+            padding: 8px 16px;
+        }
+        
+        .card{
+            flex: 0 0 100%;
+            max-width: 100%;
+            min-width: 100%;
+            margin-bottom: 20px;
+        }
+        
+        .cards-container{
+            gap: 15px;
+        }
+        
+        .cardtasarim{
+            margin-left: 0;
+        }
+        
+        .carousel-item img{
+            height: 200px;
+        }
+        
+        h2{
+            font-size: 18px !important;
+            padding: 0 5px;
+        }
+        
+        footer{
+            font-size: 14px;
+            padding: 15px 10px;
+        }
+        
+        .iceriklabel span{
+            font-size: 20px !important;
+        }
+    }
+    
+    @media screen and (max-width: 480px) {
+        nav a{
+            font-size: 14px;
+        }
+        
+        .baliklabel{
+            font-size: 20px;
+        }
+        
+        .iceriklabel{
+            font-size: 14px;
+        }
+        
+        .basadön{
+            font-size: 20px;
+            padding: 6px 12px;
+        }
+        
+        .carousel-item img{
+            height: 150px;
+        }
+        
+        h2{
+            font-size: 16px !important;
+        }
+        
+        .iceriklabel span{
+            font-size: 18px !important;
+        }
+        
+        footer{
+            font-size: 12px;
+        }
+    }
+    
+    @media screen and (min-width: 769px) and (max-width: 1024px) {
+        .card{
+            flex: 0 0 calc(50% - 20px);
+            max-width: calc(50% - 20px);
+        }
+        
+        .baliklabel{
+            font-size: 32px;
+        }
+    }
+
+    
+
+
+</style>
+<body>
+
+    <header>
+        <img src="sahingamingbanner.png" alt="Şahin Gaming Banner">
+    </header>
+    <nav>
+        <a href="index.html"><b>ANA SAYFA</b></a>
+        <a class="aleft" href="tarih.html"><b>TARİH</b></a>
+        <a class="aleft" href="turler.html"><b>TÜRLER</b></a>
+        <a style="color: white;" class="aleft" href="espor.html"><b>E-SPOR</b></a>
+        <a class="aleft" href="satis.html"><b>OYUN AL</b></a>
+        <a class="aleft" href="hakkimizda.html"><b>HAKKIMIZDA</b></a>
+        <a class="aleft" href="odevler.html"><b>ÖDEVLER</b></a>
+    </nav>
+
+    <section>
+        <div class="icerikdiv">
+        <center><label class="baliklabel"><b>🎮 E-SPOR'DAN CANLI <span style="background-color: rgb(82, 82, 255); border-radius: 10px;">HABERLER</span></b></label></center><br>
+                    
+        <div id="carouselExampleAutoplaying" class="carousel slide carousel-container" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="haber4.png" class="d-block w-100" alt="E-Spor Haber 1">
+    </div>
+    <div class="carousel-item">
+      <img src="haber5.png" class="d-block w-100" alt="E-Spor Haber 2">
+    </div>
+    <div class="carousel-item">
+      <img src="haber6.png" class="d-block w-100" alt="E-Spor Haber 3">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+        <center><label class="baliklabel"><b>Canlı E-Spor <span style="background-color: rgb(82, 82, 255); border-radius: 10px;">Siteleri</span></b></label></center> <br>   
+            
+        <div class="cards-container">
+     <div class="card">
+  <img src="sofascore.png" class="card-img-top cardresim" alt="Sofascore">
+  <div class="card-body">
+    <center><h5 class="card-title">Sofascore</h5></center>
+    <center><a href="https://www.sofascore.com/tr/espor" target="_blank" class="btn btn-primary">Siteye Git</a></center>
+  </div>
+</div>
+
+            <div class="card">
+  <img src="Twitch.png" class="card-img-top cardresim" alt="Twitch">
+  <div class="card-body">
+   <center> <h5 class="card-title">Twitch</h5></center>
+   <center> <a href="https://www.twitch.tv/directory/all/tags/Esports?lang=tr" target="_blank" class="btn btn-primary">Siteye Git</a></center>
+  </div>
+</div>
+
+            <div class="card">
+  <img src="valorantesports.png" class="card-img-top cardresim" alt="VALORANT Esports">
+  <div class="card-body">
+   <center> <h5 class="card-title">VALORANT Esports</h5></center>
+   <center> <a href="https://valorantesports.com/tr-TR" target="_blank" class="btn btn-primary">Siteye Git</a></center>
+  </div>
+</div>
+        </div>
+
+
+
+      <center><label class="baliklabel"><b>🎮 E-SPOR <span style="background-color: rgb(82, 82, 255); border-radius: 10px;">NEDİR?</span></b></label></center><br>
+ <label class="iceriklabel">
+                E-spor (elektronik spor), dijital oyunların profesyonel ve rekabetçi düzeyde oynanmasıdır. Bireysel ya da takım hâlinde oynanan oyunlarda oyuncular, ligler ve turnuvalar kapsamında mücadele eder.
+E-spor; antrenman, disiplin, strateji ve refleks gerektirdiği için günümüzde bir spor dalı olarak kabul edilmektedir. <br>
+            </label> <br>
+
+           <center><h2 style="font-family: monospace; color: rgb(82, 82, 255); background-color: white; border-radius: 10px; font-size: 25px;"><b>👤 Profesyonel E-Spor Oyuncuları</b></h2></center>
+             <label style="margin-left: 20px; display: inline-block;" class="iceriklabel"> <br>
+                <li>Belirli bir takıma bağlıdır</li>
+                <li>Günlük 6–10 saat antrenman yapabilir</li>
+                <li>Koç, analist ve psikologlarla çalışabilir</li>
+                <li>Maaş + turnuva ödülü + sponsorluk geliri elde eder</li>
+            </label> <br> <br>
+           <h2 style="font-family: monospace; color: rgb(82, 82, 255); font-size: 20px;">👤 Profesyonel Oyuncuların Özellikleri</h2>
+            <label style="margin-left: 20px; display: inline-block;" class="iceriklabel">
+                <li>Çok hızlı refleks</li>
+                <li>Üst düzey oyun bilgisi</li>
+                <li>Takım uyumu ve iletişim</li>
+                <li>Stres altında doğru karar verebilme</li> <br>
+                Profesyonel olmak için genellikle: <br>
+
+Online dereceli maçlarda üst sıralara çıkmak → Takımlar tarafından keşfedilmek → Akademi veya alt liglerden başlamak gerekir.
+            </label> <br> <br>
+ <center><h2 style="font-family: monospace; color: rgb(82, 82, 255); background-color: white; border-radius: 10px; font-size: 25px;"><b>🏆 E-SPOR TURNUVALARI</b></h2></center>
+<br>
+            <label style="margin-left: 20px; display: inline-block;" class="iceriklabel">
+               <span style="font-size: 25px;"> E-spor turnuvaları: </span>
+                <li>Ulusal</li>
+                <li>Uluslararası</li>
+                <li>Dünya şampiyonası</li>
+                şeklinde düzenlenir. <br> <br>
+
+                <span style="font-size: 25px;"> En popüler e-spor oyunları: </span>
+                <li>League of Legends</li>
+                <li>Counter-Strike 2</li>
+                <li>Valorant</li>
+                <li>Dota 2</li>
+                <li>PUBG / PUBG Mobile</li>
+            </label> <br> <br>
+<h2 style="font-family: monospace; color: rgb(82, 82, 255); font-size: 20px;">💰 TURNUVALARDA VERİLEN ÖDÜLLER</h2>
+            <label style="margin-left: 20px; display: inline-block;" class="iceriklabel">
+                E-spor, ödül havuzlarıyla dikkat çeken bir alandır. <br><br>
+                <span style="font-size: 25px;">Dünya genelinde:</span> 
+                <li>Dota 2 – The International</li>
+                → Toplam ödül: 30–40 milyon dolar seviyelerine çıkabilmiştir
+                <li>League of Legends Worlds</li>
+                → Milyonlarca dolarlık ödül + takım gelirleri
+                <li>CS Major Turnuvaları</li>
+                → 1–2 milyon dolar civarı ödül havuzu
+               <br> <br>
+<span style="font-size: 25px;">Oyuncu gelirleri:</span> 
+                <li>Aylık maaş</li>
+                <li>Turnuva ödülleri</li>
+                <li>Twitch / YouTube yayın gelirleri</li>
+                <li>Sponsor anlaşmaları</li>
+    Üst seviye bir e-spor oyuncusu yıllık yüz binlerce hatta milyonlarca dolar kazanabilir.
+            </label> <br> <br>
+<center><h2 style="font-family: monospace; color: rgb(82, 82, 255); background-color: white; border-radius: 10px; font-size: 25px;"><b> ☾☆ TÜRKİYE’DE E-SPOR </b></h2></center>
+<br>
+           <label style="margin-left: 20px; display: inline-block;" class="iceriklabel">
+            Türkiye, e-spor alanında hızla gelişen ülkelerden biridir. <br><br>
+               <span style="font-size: 25px;"> Türkiye’de e-sporun durumu: </span>
+                <li>Gençlik ve Spor Bakanlığı, e-sporu resmî olarak tanımaktadır</li>
+                <li>Lisanslı e-sporcu sistemi vardır</li>
+                <li>Üniversitelerde e-spor kulüpleri bulunur</li>
+                <li>Özel e-spor arenaları açılmıştır</li>
+                <br> <br>
+<h2 style="font-family: monospace; color: rgb(82, 82, 255); font-size: 20px;">🏟️ TÜRKİYE’DEKİ E-SPOR TAKIMLARI</h2>
+           <label style="margin-left: 20px; display: inline-block;" class="iceriklabel">
+<li>BBL Esports</li>
+                <li>FUT Esports</li>
+                <li>Papara SuperMassive</li>
+                <li>Dark Passage</li>
+                <li>Fire Flux Esports</li> <br>
+                Bu takımlar hem Türkiye liglerinde hem de Avrupa ve dünya turnuvalarında mücadele etmektedir.
+            </label> <br> <br>
+<h2 style="font-family: monospace; color: rgb(82, 82, 255); font-size: 20px;">🏆 TÜRKİYE’DEKİ E-SPOR TURNUVALARI</h2>
+                <li>TCL (Türkiye Şampiyonluk Ligi – LoL)s</li>
+                <li>Valorant Challengers Türkiye</li>
+                <li>PUBG Mobile Türkiye Ligi</li> <br>
+                <span style="font-size: 25px;"> Bu turnuvalarda: </span>
+                <li>Nakit ödüller</li>
+                <li>Uluslararası turnuvalara katılım hakkı</li>
+                <li>Sponsor destekleri</li>
+                verilmektedir.
+            </label> <br> <br>
+
+            <h2 style="font-family: monospace; color: rgb(82, 82, 255); font-size: 20px;">🎯 TÜRKİYE’DE E-SPORUN GELECEĞİ</h2>
+            <label style="margin-left: 20px; display: inline-block;" class="iceriklabel">
+                <li>Genç nüfusun ilgisi çok yüksek</li>
+                <li>Mobil e-spor özellikle hızlı büyüyor</li>
+                <li>Okullarda ve üniversitelerde yaygınlaşıyor</li> <br>
+                <li>Yayıncılık ve içerik üretimiyle birlikte gelişiyor</li>
+Türkiye, doğru yatırımlar ve eğitimle dünya çapında oyuncular çıkarmaya devam etmektedir.
+            </label> <br> <br>
+
+              <center><label style="margin-top: 100px;" class="baliklabel"><b>Sayfa Burada Bitti</b></label> <br> <br>
+            <a class="basadön" href="espor.html"><b>Başa Dön</b></a>
+        
+        </center>
+        </div>
+    </section>
+
+  <footer><span style="margin-top: 5px; display: inline-block;">© 2025 | Şahin Gaming</span></footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

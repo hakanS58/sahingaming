@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Şahin Gaming / Oyun Al</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    body{
+        padding: 0px;
+        margin: 0px;
+        overflow-x: hidden;
+    }
+    header{
+        width: 100%;
+        height: 0 auto;
+        background-color: black;
+    }
+    header img{
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    nav{
+        width: 100%;
+        min-height: 50px;
+        background-color: black;
+        text-align: center;
+        padding: 10px 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+    nav a{
+        text-decoration: none;
+        color: rgb(82, 82, 255);
+        font-size: 20px;
+        font-family: "Kanit", sans-serif;
+        display: inline-block;
+        padding: 5px 10px;
+        white-space: nowrap;
+    }
+    nav a:hover{
+        color: white;
+        
+    }
+    .aleft{
+        margin-left: 0;
+    }
+
+    section{
+        width: 100%;
+        min-height: auto;
+        background-color: #0f172a;
+        padding: 20px 0;
+    }
+    .baliklabel{
+        font-family: monospace;
+        font-size: 40px;
+        color: white;
+        display: block;
+        width: fit-content;
+        margin: 10px auto;
+        text-align: center;
+        padding: 0 5px;
+    }
+    .icerikdiv{
+        max-width: 1100px;
+        width: 100%;
+        min-height: 1000px;
+        margin: 0 auto;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+    .iceriklabel{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: white;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+    .kutu{
+        width: 100%;
+        min-height: 200px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgb(107, 107, 107);
+        border: 3px;
+        border-style: solid;
+        border-color: rgb(82, 82, 255);
+        padding: 15px;
+        box-sizing: border-box;
+        margin-bottom: 20px;
+    }
+    footer{
+        width: 100%;
+        min-height: 50px;
+        background-color: black;
+        text-align: center;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color: white;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+    }
+    .basadön{
+        text-decoration: none;
+        color: white;
+        font-family: monospace;
+        font-size: 40px;
+        background-color: rgb(82, 82, 255); 
+        border-radius: 10px;
+        padding: 10px 20px;
+        display: inline-block;
+    }
+    .basadön:hover{
+      background-color: black;
+    }
+    .cardtasarim{
+        margin-bottom: 40px;
+    }
+    .cardresim{
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+    
+    .cards-container{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin: 20px 0;
+        clear: both;
+    }
+    
+    .card{
+        flex: 0 0 calc(33.333% - 20px);
+        max-width: 300px;
+        min-width: 250px;
+    }
+    
+    .carousel-container{
+        margin: 20px 0;
+    }
+    
+    .carousel-item img{
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+
+    .odemediv {
+            max-width: 600px;
+            margin: 5px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.08);
+        }
+        .formtasarim {
+            border-radius: 8px;
+            width: 100%;
+        }
+        .odemebuton {
+            background: #0d6efd;
+            border: none;
+            border-radius: 8px;
+            padding: 12px;
+            font-size: 18px;
+        }
+        .odemebuton:hover{
+            background-color: black;
+        }
+        .odemetutarbilgi{
+            background-color: #282828;
+            width: 100%;
+            height: 100px;
+            border-radius: 15px;
+        }
+
+
+    @media screen and (max-width: 768px) {
+        nav{
+            
+            gap: 5px;
+        }
+        nav a{
+            font-size: 16px;
+            padding: 5px;
+        }
+        
+        .baliklabel{
+            font-size: 24px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        
+        .icerikdiv{
+            padding: 0 15px;
+        }
+        
+        .iceriklabel{
+            font-size: 16px;
+            padding: 0 5px;
+        }
+        
+        .card{
+            flex: 0 0 100%;
+            max-width: 100%;
+            min-width: 100%;
+            margin-bottom: 20px;
+        }
+        
+        .cards-container{
+            gap: 15px;
+        }
+        
+        .cardtasarim{
+            margin-left: 0;
+        }
+        
+        .basadön{
+            font-size: 24px;
+            padding: 8px 16px;
+        }
+        
+        .carousel-item img{
+            height: 200px;
+        }
+        
+        h2{
+            font-size: 18px !important;
+            padding: 0 5px;
+        }
+        
+        .kutu{
+            min-height: auto;
+            padding: 15px;
+        }
+        
+        footer{
+            font-size: 14px;
+            padding: 15px 10px;
+        }
+    }
+    
+    @media screen and (max-width: 480px) {
+        nav a{
+            font-size: 14px;
+        }
+        
+        .baliklabel{
+            font-size: 20px;
+        }
+        
+        .iceriklabel{
+            font-size: 14px;
+        }
+        
+        .basadön{
+            font-size: 20px;
+            padding: 6px 12px;
+        }
+        
+        .carousel-item img{
+            height: 150px;
+        }
+        
+        h2{
+            font-size: 16px !important;
+        }
+        
+        footer{
+            font-size: 12px;
+        }
+    }
+    
+    @media screen and (min-width: 769px) and (max-width: 1024px) {
+        .card{
+            flex: 0 0 calc(50% - 20px);
+            max-width: calc(50% - 20px);
+        }
+        
+        .baliklabel{
+            font-size: 32px;
+        }
+    }
+
+</style>
+<body>
+
+    <header>
+        <img src="sahingamingbanner.png" alt="Şahin Gaming Banner">
+    </header>
+    <nav>
+        <a href="index.html"><b>ANA SAYFA</b></a>
+        <a class="aleft" href="tarih.html"><b>TARİH</b></a>
+        <a class="aleft" href="turler.html"><b>TÜRLER</b></a>
+        <a class="aleft" href="espor.html"><b>E-SPOR</b></a>
+        <a style="color: white;" class="aleft" href="satis.html"><b>OYUN AL</b></a>
+        <a class="aleft" href="hakkimizda.html"><b>HAKKIMIZDA</b></a>
+        <a class="aleft" href="odevler.html"><b>ÖDEVLER</b></a>
+    </nav>
+
+    <section>
+        
+        <div class="icerikdiv">
+            <label class="baliklabel"><b>Ödemem Bilgilerinizi <span style="background-color: rgb(82, 82, 255); border-radius: 10px;">Giriniz</span></b></label> <br>
+             
+   
+            <div class="odemediv">
+    <h3 class="text-center mb-4">💳 Ödeme Bilgileri</h3>
+    <form action="odemebasarili.html" method="get">
+      <h5>Kullanıcı Bilgileri</h5>
+      <div class="mb-3">
+            <label>Gmail</label>
+            <input type="email" class="formtasarim" required placeholder="kullanıcı@gmail.com">
+        </div>
+
+              <div class="mb-3">
+            <label>Telefon No</label>
+            <input type="number" class="formtasarim" required placeholder="0507 000 0000">
+        </div>
+
+    <h5>Kart Bilgileri</h5>
+    
+        <div class="mb-3">
+            <label>Kart Üzerindeki İsim</label>
+            <input type="text" class="formtasarim" required placeholder="Adınız">
+        </div>
+
+        <div class="mb-3">
+            <label>Kart Numarası</label>
+            <input type="number" class="formtasarim" required placeholder="TR00 0000 0000 0000">
+        </div>
+
+        <div class="row">
+            <div class="col-6 mb-3">
+                <label>Son Kullanma Tarihi</label>
+                <input type="number" class="formtasarim" required placeholder="AA/YY">
+            </div>
+            <div class="col-6 mb-3">
+                <label>CVV</label>
+                <input type="number" class="formtasarim" required placeholder="***">
+            </div>
+        </div>
+<h5>Tutar Bilgisi</h5>
+        <div class="mb-4">
+<div class="odemetutarbilgi">
+<label style="color: white; margin: 5px;">Fiyat: 645 TL</label> <br>
+<label style="color: white; margin: 5px;">İndirimli Fiyat(%15): 548,25 TL</label> <br>
+<input style="margin: 5px;" required type="checkbox"> <span style="color: white;">Tüm Şartları Ve Ödemeyi Kabul Ediyorum.</span>
+</div>
+        </div>
+
+        <button type="submit" class="btn odemebuton w-100 text-white">
+            Ödemeyi Tamamla
+        </button>
+    </form>
+
+
+
+   
+</div>
+
+
+       
+        </div>       
+    </section>
+
+  <footer><span style="margin-top: 5px; display: inline-block;">© 2025 | Şahin Gaming</span></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+</body>
+</html>

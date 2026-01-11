@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Şahin Gaming</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    body{
+        padding: 0px;
+        margin: 0px;
+        overflow-x: hidden;
+    }
+    header{
+        width: 100%;
+        height: 0 auto;
+        background-color: black;
+    }
+    header img{
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    nav{
+        width: 100%;
+        min-height: 50px;
+        background-color: black;
+        text-align: center;
+        padding: 10px 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+    nav a{
+        text-decoration: none;
+        color: rgb(82, 82, 255);
+        font-size: 20px;
+        font-family: "Kanit", sans-serif;
+        display: inline-block;
+        padding: 5px 10px;
+        white-space: nowrap;
+    }
+    nav a:hover{
+        color: white;
+        
+    }
+    .aleft{
+        margin-left: 0;
+    }
+
+    section{
+        width: 100%;
+        min-height: auto;
+        background-color: #0f172a;
+        padding: 20px 0;
+    }
+    .baliklabel{
+        font-family: monospace;
+        font-size: 40px;
+        color: white;
+        display: block;
+        width: fit-content;
+        margin: 10px auto;
+        text-align: center;
+        padding: 0 5px;
+    }
+    .icerikdiv{
+        max-width: 1100px;
+        width: 100%;
+        min-height: 1000px;
+        margin: 0 auto;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+    .iceriklabel{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: white;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+    .kutu{
+        width: 100%;
+        min-height: 200px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgb(107, 107, 107);
+        border: 3px;
+        border-style: solid;
+        border-color: rgb(82, 82, 255);
+        padding: 15px;
+        box-sizing: border-box;
+        margin-bottom: 20px;
+    }
+    footer{
+        width: 100%;
+        min-height: 50px;
+        background-color: black;
+        text-align: center;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color: white;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+    }
+    .basadön{
+        text-decoration: none;
+        color: white;
+        font-family: monospace;
+        font-size: 40px;
+        background-color: rgb(82, 82, 255); 
+        border-radius: 10px;
+        padding: 10px 20px;
+        display: inline-block;
+    }
+    .basadön:hover{
+      background-color: black;
+    }
+    .cardtasarim{
+        margin-bottom: 40px;
+    }
+    .cardresim{
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+    
+    .cards-container{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin: 20px 0;
+        clear: both;
+    }
+    
+    .card{
+        flex: 0 0 calc(33.333% - 20px);
+        max-width: 300px;
+        min-width: 250px;
+    }
+    
+    .carousel-container{
+        margin: 20px 0;
+    }
+    
+    .carousel-item img{
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+
+
+    @media screen and (max-width: 768px) {
+        nav{
+            
+            gap: 5px;
+        }
+        nav a{
+            font-size: 16px;
+            padding: 5px;
+        }
+        
+        .baliklabel{
+            font-size: 24px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        
+        .icerikdiv{
+            padding: 0 15px;
+        }
+        
+        .iceriklabel{
+            font-size: 16px;
+            padding: 0 5px;
+        }
+        
+        .card{
+            flex: 0 0 100%;
+            max-width: 100%;
+            min-width: 100%;
+            margin-bottom: 20px;
+        }
+        
+        .cards-container{
+            gap: 15px;
+        }
+        
+        .cardtasarim{
+            margin-left: 0;
+        }
+        
+        .basadön{
+            font-size: 24px;
+            padding: 8px 16px;
+        }
+        
+        .carousel-item img{
+            height: 200px;
+        }
+        
+        h2{
+            font-size: 18px !important;
+            padding: 0 5px;
+        }
+        
+        .kutu{
+            min-height: auto;
+            padding: 15px;
+        }
+        
+        footer{
+            font-size: 14px;
+            padding: 15px 10px;
+        }
+    }
+    
+    @media screen and (max-width: 480px) {
+        nav a{
+            font-size: 14px;
+        }
+        
+        .baliklabel{
+            font-size: 20px;
+        }
+        
+        .iceriklabel{
+            font-size: 14px;
+        }
+        
+        .basadön{
+            font-size: 20px;
+            padding: 6px 12px;
+        }
+        
+        .carousel-item img{
+            height: 150px;
+        }
+        
+        h2{
+            font-size: 16px !important;
+        }
+        
+        footer{
+            font-size: 12px;
+        }
+    }
+    
+    @media screen and (min-width: 769px) and (max-width: 1024px) {
+        .card{
+            flex: 0 0 calc(50% - 20px);
+            max-width: calc(50% - 20px);
+        }
+        
+        .baliklabel{
+            font-size: 32px;
+        }
+    }
+
+</style>
+<body>
+
+   
+
+    <header>
+        <img src="sahingamingbanner.png" alt="Şahin Gaming Banner">
+    </header>
+    <nav>
+        <a style="color: white;" href="index.html"><b>ANA SAYFA</b></a>
+        <a class="aleft" href="tarih.html"><b>TARİH</b></a>
+        <a class="aleft" href="turler.html"><b>TÜRLER</b></a>
+        <a class="aleft" href="espor.html"><b>E-SPOR</b></a>
+        <a class="aleft" href="satis.html"><b>OYUN AL</b></a>
+        <a class="aleft" href="hakkimizda.html"><b>HAKKIMIZDA</b></a>
+        <a class="aleft" href="odevler.html"><b>ÖDEVLER</b></a>
+    </nav>
+
+    <section>
+        
+        <div class="icerikdiv">
+            <label class="baliklabel"><b>Oyun Dünyasına <span style="background-color: rgb(82, 82, 255); border-radius: 10px;">Hoşgeldiniz</span></b></label> <br>
+             
+            <div id="carouselExampleAutoplaying" class="carousel slide carousel-container" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="haber1.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="haber2.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="haber3.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<br>
+            
+            
+          <center><label class="baliklabel"><b>Popüler Oyun İndirme <span style="background-color: rgb(82, 82, 255); border-radius: 10px;">Siteleri</span></b></label></center> <br>   
+            
+          <div class="cards-container">
+     <div class="card">
+  <img src="steam.jpg" class="card-img-top cardresim" alt="...">
+  <div class="card-body">
+    <center><h5 class="card-title">Steam</h5></center>
+    <center><a href="https://store.steampowered.com/?l=turkish" target="_blank" class="btn btn-primary">Siteye Git</a></center>
+  </div>
+</div>
+
+            <div class="card">
+  <img src="epicgames.jpg" class="card-img-top cardresim" alt="...">
+  <div class="card-body">
+   <center> <h5 class="card-title">Epic Games</h5></center>
+   <center> <a href="https://store.epicgames.com/tr" target="_blank" class="btn btn-primary">Siteye Git</a></center>
+  </div>
+</div>
+
+            <div class="card">
+  <img src="PS.png" class="card-img-top cardresim" alt="...">
+  <div class="card-body">
+   <center> <h5 class="card-title">Playstation</h5></center>
+   <center> <a href="https://www.playstation.com/tr-tr/" target="_blank" class="btn btn-primary">Siteye Git</a></center>
+  </div>
+</div>
+
+            <div class="card">
+  <img src="xbox.jpg" class="card-img-top cardresim" alt="...">
+  <div class="card-body">
+   <center> <h5 class="card-title">Xbox</h5></center>
+   <center> <a href="https://www.xbox.com/tr-TR/" target="_blank" class="btn btn-primary">Siteye Git</a></center>
+  </div>
+</div>
+
+          <div class="card">
+  <img src="googleplay.webp" class="card-img-top cardresim" alt="...">
+  <div class="card-body">
+   <center> <h5 class="card-title">Google Play</h5></center>
+   <center> <a href="https://play.google.com/store/games?hl=tr" target="_blank" class="btn btn-primary">Siteye Git</a></center>
+  </div>
+</div>
+
+          <div class="card">
+  <img src="appstore.png" class="card-img-top cardresim" alt="...">
+  <div class="card-body">
+   <center> <h5 class="card-title">App Store</h5></center>
+   <center> <a href="https://apps.apple.com/tr/iphone/today" target="_blank" class="btn btn-primary">Siteye Git</a></center>
+  </div>
+</div>
+          </div>
+            <br>
+            <center><label class="baliklabel"><b>Oyun Hakkında <span style="background-color: rgb(82, 82, 255); border-radius: 10px;">Bilgiler</span></b></label></center> <br>
+            <h2 style="font-family: monospace; color: rgb(82, 82, 255); font-size: 20px;">🎯 Oyunlar Neden Önemlidir?</h2>
+            <label class="iceriklabel">
+                Oyunlar; problem çözme, yaratıcılık, hızlı düşünme ve karar verme gibi becerileri geliştirir. Aynı zamanda stres atmayı sağlar, motivasyonu artırır ve bireylerin kendilerini ifade edebilecekleri güvenli bir alan sunar. Dijital oyunlar ise günümüzde sanat, hikâye anlatımı ve teknolojinin birleştiği modern bir medya türü hâline gelmiştir.
+            </label> <br> <br>
+
+             <h2 style="font-family: monospace; color: rgb(82, 82, 255); font-size: 20px;">🎓 Eğitsel Katkıları</h2>
+             <label style="margin-left: 20px; display: inline-block;" class="iceriklabel">
+                <li> Problem çözme ve analitik düşünme becerilerini geliştirir</li>
+                <li>El–göz koordinasyonu ve refleksleri güçlendirir</li>
+                <li>Dil öğrenimi ve okuma alışkanlığına katkı sağlar (özellikle hikâye temelli oyunlar)</li>
+                <li>Stratejik düşünme ve planlama yeteneklerini artırır</li>
+                <li>Oyunlaştırma sayesinde öğrenmeyi eğlenceli ve kalıcı hâle getirir</li>
+            </label> <br> <br>
+
+            <h2 style="font-family: monospace; color: rgb(82, 82, 255); font-size: 20px;">💻 Teknolojiye Etkisi</h2>
+             <label style="margin-left: 20px; display: inline-block;" class="iceriklabel">
+                <li> Grafik teknolojileri, yapay zekâ ve fizik motorlarının gelişmesini hızlandırır</li>
+                <li>Sanal gerçeklik (VR) ve artırılmış gerçeklik (AR) gibi yenilikçi teknolojilerin önünü açar</li>
+                <li>Donanım gelişimini tetikler (ekran kartları, işlemciler vb.)</li>
+                <li>Yazılım, animasyon ve oyun motorları alanında yeni meslekler oluşturur</li>
+            </label> <br> <br>
+
+            <h2 style="font-family: monospace; color: rgb(82, 82, 255); font-size: 20px;">🤝 Sosyal Etkileşime Katkısı</h2>
+             <label style="margin-left: 20px; display: inline-block;" class="iceriklabel">
+                <li> Çevrim içi oyunlar sayesinde küresel iletişim ve arkadaşlıklar kurulur</li>
+                <li>Takım çalışması, liderlik ve iletişim becerileri gelişir</li>
+                <li>E-spor ve topluluklar aracılığıyla ortak ilgi alanları etrafında insanlar bir araya gelir</li>
+                <li>Sosyal izolasyonu azaltabilir (doğru ve dengeli kullanıldığında)</li>
+            </label> <br> <br>
+
+            <h2 style="font-family: monospace; color: rgb(82, 82, 255); font-size: 20px;">💰 Ekonomik Boyutu (Oyun Sektörü)</h2>
+             <label style="margin-left: 20px; display: inline-block;" class="iceriklabel">
+                <li> Oyun sektörü, sinema ve müzik sektöründen daha büyük bir pazar hâline gelmiştir</li>
+                <li>Yazılım, tasarım, seslendirme, pazarlama gibi alanlarda binlerce kişiye istihdam sağlar</li>
+                <li>E-spor turnuvaları, yayıncılık ve içerik üretimiyle yeni gelir modelleri oluşturur</li>
+                <li>Mobil oyunlar sayesinde küçük stüdyolar ve bireysel geliştiriciler bile küresel pazara açılabilir</li>
+            </label> <br> <br> <br>
+
+             <label class="iceriklabel">
+                Kısacası oyunlar; eğitimden teknolojiye, sosyal hayattan ekonomiye kadar pek çok alanda etkili olan güçlü bir araçtır. Doğru kullanıldığında birey ve toplum için büyük faydalar sağlar.
+            </label> <br> <br>
+
+            <center><label class="baliklabel"><b>Sıkça Sorulan <span style="background-color: rgb(82, 82, 255); border-radius: 10px;">Sorular</span></b></label></center>
+            <br>
+            <div class="kutu">
+                 <h2 style="font-family: monospace; color: rgb(82, 82, 255); font-size: 20px; padding: 10px;">Oyunlar Bağımlılık Yapar mı?</h2>
+                  <label style="color: black;" class="iceriklabel">
+                Evet, oyunlar bağımlılık yapabilir, ancak bu durum her oyuncu için geçerli değildir. Bağımlılık; oyunun kişinin günlük yaşamını, okulunu, işini, sosyal ilişkilerini ve sağlığını olumsuz etkilemesi durumunda ortaya çıkar. Özellikle kontrolsüz ve uzun süreli oyun oynama, ödül sistemi güçlü olan oyunlar ve kaçış amacıyla oyunlara yönelme riski artırır.
+Önemli olan oyunun süresi ve amacıdır. Dengeli oynandığında oyunlar zararlı değil, aksine faydalı olabilir.
+            </label>
+            </div>
+
+            <div class="kutu">
+                 <h2 style="font-family: monospace; color: rgb(82, 82, 255); font-size: 20px; padding: 10px;">Günde kaç saat oyun oynanmalı?</h2>
+                  <label style="color: black;" class="iceriklabel">
+Bu yaşa ve yaşam düzenine göre değişir, ancak genel öneriler şunlardır: <br>
+
+Çocuklar (6–12 yaş): Günde en fazla 1 saat <br>
+
+Ergenler (13–18 yaş): Günde 1–2 saat <br>
+
+Yetişkinler: Günlük sorumlulukları aksatmamak şartıyla 1–3 saat <br>
+
+Uzmanlar, uzun süre aralıksız oynamak yerine 30–60 dakikada bir mola verilmesini önerir. Eğer oyun; dersleri, işi, uykuyu veya sosyal hayatı aksatıyorsa süre fazladır.
+            </label>
+            </div>
+
+            <div class="kutu">
+                 <h2 style="font-family: monospace; color: rgb(82, 82, 255); padding: 10px; font-size: 20px;">E-spor gerçekten spor mu?</h2>
+                  <label style="color: black;" class="iceriklabel">
+Evet, e-spor birçok kritere göre bir spor dalı olarak kabul edilmektedir. Çünkü: <br>
+
+Rekabet vardır <br>
+
+Profesyonel antrenman gerektirir <br>
+
+Takım çalışması, strateji ve disiplin içerir <br>
+
+Ulusal ve uluslararası turnuvalar ve ligler düzenlenir <br>
+
+Ancak klasik sporlardan farkı, fiziksel hareketin sınırlı olmasıdır. Buna rağmen refleks, el–göz koordinasyonu, zihinsel dayanıklılık ve hızlı karar verme gibi beceriler yoğun şekilde kullanılır. Bu nedenle e-spor genellikle "zihinsel spor" olarak tanımlanır.
+            </label>
+            </div>
+
+         <center><label class="baliklabel"><b>Buraya Kadar Okuduğun İçin Teşekkürler</b></label> <br> <br>
+            <a class="basadön" href="index.html"><b>Başa Dön</b></a>
+        
+        </center>
+       
+        </div>
+
+      
+        
+       
+    </section>
+
+  <footer><span style="margin-top: 5px; display: inline-block;">© 2025 | Şahin Gaming</span></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+</body>
+</html>
